@@ -1,5 +1,7 @@
 # 404 Sequence Genie v1.6
 
+[Support on Ko-fi](https://ko-fi.com/aveycole) | [Buy Me a Coffee](https://buymeacoffee.com/aveycole)
+
 Sequence Genie extends the Sound Generator in SP-ETC v9.53 for the Roland SP-404MKII. See the [project page and browser builder](https://aveycole.github.io/404-Sequence-Genie/). The upstream SP-ETC documentation remains below.
 
 The browser builder defaults to a custom selection of DOOM OS 0.7.4 (651C), SP-ETC v9.53, the Genie Suite, and the Cheddar Butt portrait. The custom controls show the linked firmware size and the bytes remaining before the settings sector. Use original Roland 5.52 APP1 for that build. The legacy Genie build also accepts exact SP-ETC v9.53 APP1.
@@ -603,3 +605,12 @@ DOOM OS 0.6.1 ED5E base is by Quintus Oostendorp / Klangfeld Labs under the
 MIT License ([LICENSE](LICENSE)), retained unchanged. FX deep edit's parameter
 table comes from DM-404's `core/fx/fxmap.json` by Nicholas Petty and the dm-404
 contributors, under the MIT License ([THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)).
+
+## Support
+<p align="center">
+  <img src="assets/cheddar-butt.jpg" width="260" alt="Gray and white cat yawning among dry oak leaves"><br>
+  <em>Cheddar Butt</em>
+</p>
+<p align="center">
+  <a href="https://ko-fi.com/aveycole">Support on Ko-fi</a> | <a href="https://buymeacoffee.com/aveycole">Buy Me a Coffee</a>
+</p>
